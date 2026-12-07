@@ -1,0 +1,99 @@
+.topbar {
+  border-bottom: 1px solid var(--line);
+  background: #1e1e2ee0;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  height: 76px;
+  padding: 0 72px;
+  display: flex;
+}
+.desktop-nav {
+  align-items: center;
+  gap: 28px;
+  display: flex;
+}
+.desktop-nav a {
+  color: #a6adc8;
+  font-size: 12px;
+  transition: color 0.2s;
+}
+.desktop-nav a:hover {
+  color: var(--mauve);
+}
+.nav-actions {
+  align-items: center;
+  gap: 16px;
+  display: flex;
+}
+.language-switch {
+  border: 1px solid var(--line);
+  background: #31324455;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 7px;
+  display: flex;
+}
+.language-switch button {
+  color: var(--faint);
+  font: 10px var(--mono);
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  padding: 0;
+}
+.language-switch button.active {
+  color: var(--mauve);
+}
+.language-switch span {
+  background: var(--line);
+  width: 1px;
+  height: 10px;
+}
+@media (width<=900px) {
+  .topbar {
+    padding: 0 42px;
+  }
+  .desktop-nav {
+    gap: 17px;
+  }
+  .desktop-nav a {
+    font-size: 10px;
+  }
+  .desktop-nav a {
+    font-size: 13px;
+  }
+}
+@media (width<=640px) {
+  .topbar {
+    flex-wrap: wrap;
+    gap: 0;
+    height: auto;
+    min-height: 66px;
+    padding: 13px 23px 10px;
+  }
+  .desktop-nav {
+    scrollbar-width: none;
+    order: 3;
+    gap: 23px;
+    width: 100%;
+    padding: 14px 1px 3px;
+    overflow-x: auto;
+  }
+  .desktop-nav::-webkit-scrollbar {
+    display: none;
+  }
+  .desktop-nav a {
+    flex: none;
+    font-size: 10px;
+  }
+  .nav-actions {
+    margin-left: auto;
+  }
+}
+.desktop-nav a {
+  font-size: 14px;
+}
+.language-switch button {
+  font-size: 12px;
+}

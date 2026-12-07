@@ -1,0 +1,145 @@
+.projects {
+  background: #181825;
+  padding-top: 85px;
+  padding-bottom: 90px;
+}
+.project-grid {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  display: grid;
+}
+.project-card {
+  background: #313244;
+  border: 1px solid var(--line);
+  flex-direction: column;
+  min-width: 0;
+  padding: 15px;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+  display: flex;
+}
+.project-card:hover {
+  background: #45475a;
+  border-color: var(--line);
+}
+.project-card.featured {
+  grid-column: span 2;
+}
+.project-top {
+  justify-content: space-between;
+  align-items: center;
+  min-height: 18px;
+  display: flex;
+}
+.project-type {
+  color: #a6adc8;
+  font-size: 9px;
+}
+.project-title-row {
+  margin-top: 10px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+}
+.project-title-row h3 {
+  font: 700 16px var(--mono);
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+.external-arrow {
+  color: #7f849c;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+.project-card:hover .external-arrow {
+  color: var(--mauve);
+}
+.project-description {
+  color: #a6adc8;
+  min-height: 58px;
+  margin: 10px 0 13px;
+  font-size: 10px;
+  line-height: 1.7;
+}
+.project-stack {
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: auto;
+  display: flex;
+}
+.project-stack span {
+  border: 1px solid var(--line);
+  color: #bac2de;
+  font: 8px var(--mono);
+  padding: 4px 7px;
+}
+.project-meta {
+  border-top: 1px solid var(--line);
+  color: #7f849c;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 10px;
+  font-size: 8px;
+  display: flex;
+}
+@media (width<=900px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .project-card.featured {
+    grid-column: span 2;
+  }
+  .project-description {
+    font-size: 13px;
+  }
+}
+@media (width<=1100px) and (width>=901px) {
+  .project-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (width<=640px) {
+  .projects {
+    padding-top: 61px;
+    padding-bottom: 62px;
+  }
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+  .project-card.featured {
+    grid-column: auto;
+  }
+  .project-description {
+    min-height: auto;
+    margin-bottom: 14px;
+  }
+  .project-card {
+    padding: 13px;
+  }
+  .project-description {
+    font-size: 14px;
+  }
+  .project-type {
+    font-size: 12px;
+  }
+}
+.project-type {
+  font-size: 12px;
+}
+.project-title-row h3 {
+  font-size: 19px;
+}
+.project-description {
+  min-height: 0;
+  font-size: 14px;
+}
+.project-stack span {
+  font-size: 10px;
+}
+.project-meta {
+  font-size: 11px;
+}

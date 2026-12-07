@@ -1,0 +1,49 @@
+.back-top:hover {
+  color: var(--mauve);
+}
+.footer {
+  background: #181825;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  min-height: 72px;
+  padding: 13px 72px;
+  display: flex;
+}
+.footer .wordmark {
+  font-size: 13px;
+}
+.back-top {
+  color: #a6adc8;
+  align-items: center;
+  gap: 8px;
+  font-size: 9px;
+  line-height: 1;
+  transition: color 0.2s;
+  display: inline-flex;
+}
+.back-top svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+@media (width<=900px) {
+  .footer {
+    padding-left: 42px;
+    padding-right: 42px;
+  }
+}
+@media (width<=640px) {
+  .footer {
+    flex-wrap: wrap;
+    min-height: 70px;
+    padding: 13px 23px;
+  }
+  .back-top {
+    margin-left: auto;
+    font-size: 8px;
+  }
+}
+.back-top {
+  font-size: 14px;
+}

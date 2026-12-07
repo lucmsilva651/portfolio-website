@@ -1,0 +1,445 @@
+:root {
+  color: #cdd6f4;
+  color-scheme: dark;
+  font-synthesis: none;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "ROND" 0;
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
+  --base: #1e1e2e;
+  --text: #cdd6f4;
+  --muted: #a6adc8;
+  --surface-0: #313244;
+  --surface-1: #45475a;
+  --faint: #7f849c;
+  --line: #45475a;
+  --mauve: #cba6f7;
+  --lavender: #b4befe;
+  --mono: "Kode Mono", monospace;
+  background: var(--base);
+  font-family: var(--mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 30px;
+}
+
+body {
+  background: var(--base);
+  width: min(1100px, 87vw);
+  color: var(--text);
+  zoom: 1.12;
+  margin: 0 auto;
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--mauve);
+  outline-offset: 3px;
+}
+
+.button:focus-visible,
+.donation-card button:focus-visible,
+.project-card:focus-visible,
+.social-links a:focus-visible {
+  outline: 0;
+  box-shadow: inset 0 0 0 3px currentColor;
+}
+
+button {
+  color: inherit;
+}
+
+::selection {
+  background: var(--mauve);
+  color: var(--base);
+}
+
+.site-shell {
+  background: var(--base);
+  position: relative;
+  overflow-x: clip;
+  box-shadow: 0 28px 90px #00000040;
+}
+
+:is(
+  .profile-card,
+  .floating-note,
+  .about-stats,
+  .project-card,
+  .skill-card,
+  .language-strip,
+  .education-card,
+  .credentials-card,
+  .contact-heading,
+  .contact-copy,
+  .donations,
+  .donation-card,
+  .social-links a,
+  .button,
+  .donation-card button
+) {
+  --cut-edge: var(--line);
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+  position: relative;
+}
+
+:is(
+  .profile-card,
+  .floating-note,
+  .about-stats,
+  .project-card,
+  .skill-card,
+  .language-strip,
+  .education-card,
+  .credentials-card,
+  .contact-heading,
+  .contact-copy,
+  .donations,
+  .donation-card,
+  .social-links a,
+  .button,
+  .donation-card button
+)::after {
+  content: "";
+  position: absolute;
+  z-index: 9;
+  top: 4.5px;
+  right: -2px;
+  width: 14px;
+  height: 1px;
+  background: var(--cut-edge);
+  pointer-events: none;
+  transform: rotate(45deg);
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 10;
+  top: 8px;
+  left: 8px;
+  padding: 10px 14px;
+  color: #1e1e2e;
+  background: var(--mauve);
+  clip-path: polygon(10px 0, 100% 0, 100% 100%, 0 100%, 0 10px);
+  transform: translateY(-160%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.section-pad {
+  padding-left: 72px;
+  padding-right: 72px;
+}
+
+.wordmark {
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+  align-items: center;
+  gap: 9px;
+  font-size: 16px;
+  font-weight: 800;
+  display: inline-flex;
+}
+
+.text-link:hover {
+  color: var(--mauve);
+}
+
+.presence {
+  background: var(--mauve);
+  width: 7px;
+  height: 7px;
+  display: inline-block;
+  box-shadow: 0 0 12px #cba6f78c;
+}
+
+.section-kicker {
+  color: #a6adc8;
+  font: 10px var(--mono);
+  letter-spacing: 0.075em;
+  align-items: center;
+  gap: 11px;
+  display: flex;
+}
+
+.mini-label {
+  color: #a6adc8;
+  font: 10px var(--mono);
+  letter-spacing: 0.075em;
+  align-items: center;
+  gap: 11px;
+  display: flex;
+}
+
+.button {
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  min-height: 44px;
+  padding: 0 17px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid var(--surface-1);
+  --cut-edge: var(--surface-1);
+  transition: background 0.2s;
+  display: inline-flex;
+}
+
+.button-primary {
+  background: var(--mauve);
+  color: var(--base);
+}
+
+.button-primary:hover {
+  background: var(--lavender);
+}
+
+.button-quiet {
+  color: #cdd6f4;
+  border: 1px solid var(--surface-1);
+}
+
+.button-quiet:hover {
+  background: #45475a40;
+}
+
+.section-kicker {
+  color: #a6adc8;
+}
+
+.section-kicker > span {
+  color: var(--mauve);
+}
+
+.section-heading h2 {
+  font: 700 43px/1.12 var(--mono);
+  letter-spacing: -0.06em;
+  margin: 0;
+}
+
+.section-heading {
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+  margin-bottom: 31px;
+  display: flex;
+}
+
+.section-heading h2 {
+  margin-top: 13px;
+  font-size: 38px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin: 8px 0 0;
+  font-size: 12px;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #bac2de;
+  white-space: nowrap;
+  font-size: 11px;
+  transition: color 0.2s;
+}
+
+.text-link svg {
+  color: var(--mauve);
+  flex: none;
+  font-size: 18px;
+}
+
+.mini-label {
+  color: #cdd6f4;
+  font-size: 9px;
+}
+
+.button-light {
+  color: var(--text);
+  background: var(--surface-0);
+  border-color: var(--surface-1);
+  --cut-edge: var(--surface-1);
+  min-height: 41px;
+}
+
+@media (width<=900px) {
+  .section-pad {
+    padding-left: 42px;
+    padding-right: 42px;
+  }
+}
+
+@media (width<=640px) {
+  html {
+    scroll-padding-top: 16px;
+  }
+
+  .section-pad {
+    padding-left: 23px;
+    padding-right: 23px;
+  }
+
+  body {
+    width: 100%;
+    zoom: 1;
+  }
+
+  .wordmark {
+    font-size: 14px;
+  }
+
+  .button {
+    gap: 14px;
+    min-height: 42px;
+    padding: 0 13px;
+    font-size: 10px;
+  }
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .section-heading {
+    align-items: start;
+    margin-bottom: 24px;
+  }
+
+  .section-heading h2 {
+    margin-top: 11px;
+  }
+
+  .section-heading p {
+    max-width: 240px;
+    font-size: 10px;
+    line-height: 1.6;
+  }
+
+  .section-heading > .text-link {
+    align-self: end;
+    padding-bottom: 3px;
+    font-size: 9px;
+  }
+
+  .section-kicker {
+    font-size: 10px;
+  }
+
+  .mini-label {
+    font-size: 10px;
+  }
+
+  .button {
+    font-size: 13px;
+  }
+
+  .section-heading h2 {
+    font-size: 36px;
+  }
+
+  .section-heading p {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  :before {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  :after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  font-size: 16px;
+}
+
+.section-kicker {
+  font-size: 12px;
+}
+
+.mini-label {
+  font-size: 12px;
+}
+
+.button {
+  min-height: 50px;
+  font-size: 15px;
+}
+
+.section-heading p {
+  font-size: 15px;
+}
+
+.text-link {
+  font-size: 14px;
+}
+
+.mini-label {
+  font-size: 11px;
+}
+
+.button-light {
+  background: #313244;
+}
+
+.button-light:hover {
+  background: var(--surface-1);
+}

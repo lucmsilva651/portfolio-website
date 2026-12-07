@@ -1,0 +1,273 @@
+.contact h2 {
+  font: 700 43px/1.12 var(--mono);
+  letter-spacing: -0.06em;
+  margin: 0;
+}
+.contact {
+  background: var(--mauve);
+  color: #1e1e2e;
+  padding-top: 57px;
+  padding-bottom: 23px;
+  position: relative;
+  overflow: hidden;
+}
+.contact-orb {
+  border: 1px solid #1e1e2e1f;
+  width: 370px;
+  height: 370px;
+  position: absolute;
+  top: -176px;
+  right: -65px;
+  box-shadow:
+    0 0 0 38px #1e1e2e09,
+    0 0 0 78px #1e1e2e06;
+}
+.contact .section-kicker {
+  color: #585b70;
+  position: relative;
+}
+.contact .section-kicker > span {
+  color: #45475a;
+}
+.contact-grid {
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: start;
+  gap: 60px;
+  margin: 19px 0 55px;
+  display: grid;
+  position: relative;
+}
+.contact-heading {
+  --cut-edge: var(--line);
+  border: 1px solid var(--line);
+  min-width: 0;
+  padding: 24px;
+}
+.contact h2 {
+  max-width: 480px;
+  font-size: 49px;
+}
+.contact h2 svg {
+  vertical-align: top;
+  margin-left: 10px;
+  font-size: 0.55em;
+}
+.contact-copy p {
+  color: #45475a;
+  max-width: 340px;
+  margin: 0 0 17px;
+  font-size: 11px;
+  line-height: 1.8;
+}
+@media (width<=640px) {
+  .contact {
+    padding-top: 44px;
+    padding-bottom: 17px;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    margin: 17px 0 36px;
+  }
+  .contact h2 {
+    max-width: 350px;
+    font-size: 40px;
+  }
+  .contact-copy p {
+    font-size: 10px;
+  }
+  .contact-orb {
+    width: 245px;
+    height: 245px;
+    top: -90px;
+    right: -100px;
+  }
+  .contact-copy p {
+    font-size: 14px;
+  }
+  .contact-socials h3 {
+    font-size: 21px;
+  }
+  .donations h3 {
+    font-size: 21px;
+  }
+  .social-links {
+    gap: 8px;
+  }
+  .social-links a {
+    min-height: 42px;
+    font-size: 13px;
+  }
+  .donations {
+    padding: 15px;
+  }
+  .donations-heading p {
+    font-size: 13px;
+  }
+  .donation-options {
+    grid-template-columns: 1fr;
+  }
+  .donation-card strong {
+    font-size: 11px;
+  }
+  .donation-card button {
+    font-size: 11px;
+  }
+}
+.contact-copy p {
+  font-size: 15px;
+}
+.contact-socials {
+  margin: 34px 0 0;
+  position: relative;
+}
+.contact-socials h3 {
+  font: 700 24px/1.2 var(--mono);
+  margin: 0 0 14px;
+}
+.donations h3 {
+  font: 700 24px/1.2 var(--mono);
+  margin: 0 0 14px;
+}
+.social-links {
+  flex-wrap: wrap;
+  gap: 10px;
+  display: flex;
+}
+.social-links a {
+  --cut-edge: var(--line);
+  border: 1px solid var(--line);
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0 14px;
+  font-size: 14px;
+  transition: background 0.2s;
+  display: inline-flex;
+}
+.social-links a:hover {
+  background: #1e1e2e14;
+}
+.social-links svg {
+  width: 20px;
+  height: 20px;
+}
+.donations {
+  --cut-edge: var(--line);
+  background: #1e1e2e0f;
+  border: 1px solid var(--line);
+  margin: 0 0 34px;
+  padding: 22px;
+  position: relative;
+}
+.donations-heading {
+  align-items: flex-start;
+  gap: 13px;
+  display: flex;
+}
+.donations-heading > svg {
+  flex: none;
+  width: 25px;
+  height: 25px;
+  margin-top: 2px;
+}
+.donations-heading p {
+  color: #45475a;
+  max-width: 680px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.donations-heading h3 {
+  margin-bottom: 6px;
+}
+.donation-options {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+  display: grid;
+}
+.donation-card {
+  --cut-edge: var(--line);
+  border: 1px solid var(--line);
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 8px 12px;
+  min-width: 0;
+  padding: 13px;
+  display: grid;
+}
+.donation-card .mini-label {
+  color: #45475a;
+  grid-column: 1/-1;
+}
+.donation-card strong {
+  overflow-wrap: anywhere;
+  min-width: 0;
+  font: 500 12px/1.5 var(--mono);
+}
+.donation-card button {
+  color: inherit;
+  cursor: pointer;
+  background: 0 0;
+  --cut-edge: var(--line);
+  border: 1px solid var(--line);
+  align-items: center;
+  gap: 6px;
+  padding: 7px 9px;
+  font-size: 12px;
+  display: inline-flex;
+}
+.donation-card button svg {
+  width: 16px;
+  height: 16px;
+}
+.contact-copy {
+  --cut-edge: var(--line);
+  border: 1px solid var(--line);
+  min-width: 0;
+  padding: 24px;
+  flex-direction: column;
+  align-items: flex-start;
+  display: flex;
+}
+.contact-copy .button-light {
+  gap: 10px;
+}
+.contact-copy .button-light svg {
+  width: 20px;
+  height: 20px;
+}
+.email-link {
+  color: #45475a;
+  text-underline-offset: 3px;
+  margin-top: 13px;
+  font-size: 14px;
+  text-decoration: underline;
+}
+.email-link:hover {
+  color: #1e1e2e;
+}
+
+.donation-card button:focus-visible,
+.social-links a:focus-visible,
+.email-link:focus-visible {
+  outline: 3px solid #1e1e2e;
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .donation-options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .donation-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .donation-card strong {
+    grid-column: 1 / -1;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+}
