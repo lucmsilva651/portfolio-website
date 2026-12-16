@@ -188,6 +188,8 @@ export const messages = {
       ["2024", "#EstrelaDaProgramação", "Governo do Estado de São Paulo"],
     ],
     allCredentials: "Ver certificações no LinkedIn",
+    moreCredentials: "Ver mais certificados",
+    supportToggle: "Apoiar meu trabalho",
     contactLabel: "VAMOS CONVERSAR?",
     contactTitle: "Vamos conversar?",
     contactText:
@@ -399,6 +401,8 @@ export const messages = {
       ["2024", "#EstrelaDaProgramação", "Government of São Paulo"],
     ],
     allCredentials: "View all credentials on LinkedIn",
+    moreCredentials: "Show more certificates",
+    supportToggle: "Support my work",
     contactLabel: "LET’S TALK",
     contactTitle: "Let’s talk",
     contactText:

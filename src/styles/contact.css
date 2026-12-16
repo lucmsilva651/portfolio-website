@@ -271,3 +271,11 @@
     word-break: normal;
   }
 }
+
+.donations-summary {
+  cursor: pointer;
+  padding: 16px 0 4px;
+  color: var(--mauve);
+  font: 700 13px var(--mono);
+}
+.donations-summary:hover { color: var(--lavender); }

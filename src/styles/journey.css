@@ -216,3 +216,11 @@
 .credential-row > div span {
   font-size: 11px;
 }
+
+.credentials-more summary {
+  cursor: pointer;
+  padding: 13px 2px;
+  color: var(--mauve);
+  font: 700 12px var(--mono);
+}
+.credentials-more summary:hover { color: var(--lavender); }

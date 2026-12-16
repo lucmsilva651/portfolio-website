@@ -54,7 +54,7 @@ const { t, tm, rt } = useI18n();
         </div>
         <div class="credential-list">
           <div
-            v-for="item in tm('credentials')"
+            v-for="item in tm('credentials').slice(0, 5)"
             :key="item[1]"
             class="credential-row"
           >
@@ -69,6 +69,26 @@ const { t, tm, rt } = useI18n();
             />
           </div>
         </div>
+        <details class="credentials-more">
+          <summary>{{ t("moreCredentials") }}</summary>
+          <div class="credential-list">
+            <div
+              v-for="item in tm('credentials').slice(5)"
+              :key="item[1]"
+              class="credential-row"
+            >
+              <span class="credential-year">{{ rt(item[0]) }}</span>
+              <div>
+                <strong>{{ rt(item[1]) }}</strong><span>{{ rt(item[2]) }}</span>
+              </div>
+              <Icon
+                class="credential-arrow"
+                icon="ph:arrow-up-right"
+                aria-hidden="true"
+              />
+            </div>
+          </div>
+        </details>
       </article>
     </div>
   </section>

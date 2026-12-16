@@ -65,7 +65,8 @@ const copyAddress = async (label, value) => {
         }}</a>
       </div>
     </div>
-    <div class="donations">
+    <details class="donations">
+      <summary class="donations-summary">{{ t("supportToggle") }}</summary>
       <div class="donations-heading">
         <Icon icon="ph:heart" aria-hidden="true" />
         <div>
@@ -102,7 +103,7 @@ const copyAddress = async (label, value) => {
           </button>
         </div>
       </div>
-    </div>
+    </details>
     <span class="sr-only" aria-live="polite">{{
       copied ? t("copied") : ""
     }}</span>
