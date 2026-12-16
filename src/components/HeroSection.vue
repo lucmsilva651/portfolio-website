@@ -8,6 +8,7 @@ const { t } = useI18n();
 <template>
   <section class="hero section-pad" aria-labelledby="page-title">
     <div class="hero-copy">
+      <p class="availability-badge"><span class="presence" aria-hidden="true"></span>{{ t("availability") }}</p>
       <h1 id="page-title">
         {{ t("headline")
         }}<Icon

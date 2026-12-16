@@ -290,3 +290,22 @@
 .floating-note {
   font-size: 11px;
 }
+
+.availability-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 22px;
+  padding: 8px 13px;
+  border: 1px solid #cba6f766;
+  background: #cba6f714;
+  color: var(--text);
+  font: 600 12px var(--mono);
+  letter-spacing: 0.02em;
+}
+.hero-actions { flex-wrap: wrap; }
+.profile-image-wrap { width: 132px; height: 132px; }
+@media (width<=640px) {
+  .availability-badge { font-size: 11px; line-height: 1.5; }
+  .profile-image-wrap { width: 108px; height: 108px; }
+}
