@@ -537,3 +537,13 @@ body :is(.about,.projects,.skills,.journey,.contact,footer) { background: transp
 .social-links a { border-radius: 999px; background: #ffffff12; border: 1px solid var(--glass-border); backdrop-filter: blur(14px) saturate(170%); }
 .donation-card button { border-radius: 999px; }
 .skill-card, .education-card, .credentials-card { border-radius: 30px; }
+
+@media (width<=640px) {
+  body { width: 100%; }
+  .section-pad { padding-left: 20px; padding-right: 20px; }
+  .project-card:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button, .project-card { transition: none; }
+  .button:hover, .project-card:hover { transform: none; }
+}
