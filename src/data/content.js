@@ -48,6 +48,7 @@ export const messages = {
     projectsLabel: "FEITO COM CURIOSIDADE",
     projectsTitle: "Projetos em destaque",
     projectsSub: "Ideias pessoais e projetos desenvolvidos em colaboração.",
+    projectLinkLabel: "Ver projeto",
     projects: [
       {
         name: "NeoPlayer",
@@ -262,6 +263,7 @@ export const messages = {
     projectsLabel: "BUILT WITH CURIOSITY",
     projectsTitle: "Selected projects",
     projectsSub: "Personal ideas and projects built in collaboration.",
+    projectLinkLabel: "View project",
     projects: [
       {
         name: "NeoPlayer",

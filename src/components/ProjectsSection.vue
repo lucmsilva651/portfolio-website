@@ -3,6 +3,14 @@ import { Icon } from "@iconify/vue";
 import { useI18n } from "vue-i18n";
 
 const { t, tm, rt } = useI18n();
+const coverIcons = [
+  "ph:music-notes",
+  "ph:robot",
+  "ph:compass",
+  "ph:cloud-sun",
+  "ph:waveform",
+  "ph:moon-stars",
+];
 </script>
 
 <template>
@@ -32,11 +40,15 @@ const { t, tm, rt } = useI18n();
         v-for="(project, index) in tm('projects')"
         :key="project.href"
         class="project-card"
-        :class="{ featured: index < 2 }"
+        :class="`cover-${index + 1}`"
         :href="project.href"
         target="_blank"
         rel="noreferrer"
       >
+        <div class="project-cover" aria-hidden="true">
+          <Icon :icon="coverIcons[index]" />
+          <span>{{ String(index + 1).padStart(2, "0") }}</span>
+        </div>
         <div class="project-top">
           <span class="project-type">{{ rt(project.type) }}</span>
         </div>
@@ -54,6 +66,7 @@ const { t, tm, rt } = useI18n();
         </div>
         <div class="project-meta">
           <span>{{ rt(project.meta) }}</span>
+          <span class="project-link-label">{{ t("projectLinkLabel") }}</span>
         </div>
       </a>
     </div>

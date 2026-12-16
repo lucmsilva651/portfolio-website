@@ -143,3 +143,39 @@
 .project-meta {
   font-size: 11px;
 }
+
+/* Redesign: uniform grid with visual covers */
+.project-grid { grid-template-columns: repeat(3, 1fr); }
+.project-card { padding: 0 0 16px; overflow: hidden; }
+.project-card > :not(.project-cover) { margin-left: 16px; margin-right: 16px; }
+.project-cover {
+  height: 118px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 14px 16px;
+  color: #cdd6f4;
+  background:
+    radial-gradient(circle at 82% 18%, #cba6f755, transparent 42%),
+    linear-gradient(135deg, #45475a, #1e1e2e);
+  border-bottom: 1px solid var(--line);
+}
+.project-cover svg { font-size: 44px; color: var(--mauve); }
+.project-cover span { font: 700 13px var(--mono); color: #a6adc8; }
+.cover-2 .project-cover { background: radial-gradient(circle at 18% 20%, #89b4fa55, transparent 45%), linear-gradient(135deg, #313244, #1e1e2e); }
+.cover-2 .project-cover svg { color: #89b4fa; }
+.cover-3 .project-cover { background: radial-gradient(circle at 80% 80%, #a6e3a155, transparent 45%), linear-gradient(135deg, #313244, #1e1e2e); }
+.cover-3 .project-cover svg { color: #a6e3a1; }
+.cover-4 .project-cover { background: radial-gradient(circle at 20% 80%, #f9e2af55, transparent 45%), linear-gradient(135deg, #313244, #1e1e2e); }
+.cover-4 .project-cover svg { color: #f9e2af; }
+.cover-5 .project-cover { background: radial-gradient(circle at 85% 25%, #f38ba855, transparent 45%), linear-gradient(135deg, #313244, #1e1e2e); }
+.cover-5 .project-cover svg { color: #f38ba8; }
+.cover-6 .project-cover { background: radial-gradient(circle at 15% 25%, #94e2d555, transparent 45%), linear-gradient(135deg, #181825, #1e1e2e); }
+.cover-6 .project-cover svg { color: #94e2d5; }
+.project-link-label { color: var(--mauve); font-weight: 700; white-space: nowrap; }
+@media (width<=900px) { .project-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (width<=640px) {
+  .project-grid { grid-template-columns: 1fr; }
+  .project-cover { height: 96px; }
+}
