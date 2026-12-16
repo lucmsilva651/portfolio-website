@@ -1,6 +1,7 @@
 <script setup>
 import { Icon } from "@iconify/vue";
 import { useI18n } from "vue-i18n";
+import { LiquidGlass } from "@wxperia/liquid-glass-vue";
 
 const { t } = useI18n();
 </script>
@@ -36,6 +37,7 @@ const { t } = useI18n();
     <div class="hero-visual">
       <div class="visual-orbit orbit-one" aria-hidden="true"></div>
       <div class="visual-orbit orbit-two" aria-hidden="true"></div>
+      <LiquidGlass class="profile-glass" :displacement-scale="48" :blur-amount="0.08" :saturation="165" :aberration-intensity="1.6" :elasticity="0.18" :corner-radius="36" padding="0">
       <div class="profile-card">
         <div class="profile-card-top">
           <span>{{ t("portfolioLabel") }}</span><span
@@ -67,6 +69,7 @@ const { t } = useI18n();
           <span>{{ t("buildLine") }}</span>
         </div>
       </div>
+      </LiquidGlass>
       <div class="floating-note note-code">
         <span class="note-icon"><Icon icon="ph:code" aria-hidden="true" /></span
         ><span

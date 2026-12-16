@@ -309,3 +309,21 @@
   .availability-badge { font-size: 11px; line-height: 1.5; }
   .profile-image-wrap { width: 108px; height: 108px; }
 }
+
+/* Liquid Glass hero */
+.hero { background: transparent; min-height: 640px; }
+.hero h1 { font-size: clamp(44px, 6vw, 72px); line-height: 1.02; max-width: 620px; }
+.profile-glass { z-index: 1; transform: rotate(2deg); }
+.profile-card {
+  transform: none;
+  border-radius: 36px;
+  background: linear-gradient(160deg, #ffffff2b, #ffffff0d 60%);
+}
+.availability-badge {
+  border-radius: 999px;
+  background: #ffffff1a;
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  font-family: var(--sans);
+}
+.floating-note { border-radius: 22px; }
