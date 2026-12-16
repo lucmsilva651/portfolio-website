@@ -12,7 +12,7 @@
   -webkit-font-smoothing: antialiased;
   --base: #1e1e2e;
   --text: #cdd6f4;
-  --muted: #a6adc8;
+  --muted: #bac2de;
   --surface-0: #313244;
   --surface-1: #45475a;
   --faint: #7f849c;
@@ -20,8 +20,9 @@
   --mauve: #cba6f7;
   --lavender: #b4befe;
   --mono: "Kode Mono", monospace;
+  --sans: "Inter", system-ui, sans-serif;
   background: var(--base);
-  font-family: var(--mono);
+  font-family: var(--sans);
 }
 
 * {
@@ -30,7 +31,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 30px;
+  scroll-padding-top: 96px;
 }
 
 body {
@@ -442,4 +443,12 @@ body {
 
 .button-light:hover {
   background: var(--surface-1);
+}
+
+/* Redesign: readable body text, mono kept for display and labels */
+h1, h2, h3, .wordmark, .section-kicker, .mini-label, .button {
+  font-family: var(--mono);
+}
+p, li {
+  line-height: 1.7;
 }

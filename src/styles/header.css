@@ -1,6 +1,10 @@
 .topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
   border-bottom: 1px solid var(--line);
-  background: #1e1e2ee0;
+  background: #1e1e2ed9;
+  backdrop-filter: blur(14px);
   justify-content: space-between;
   align-items: center;
   gap: 30px;
