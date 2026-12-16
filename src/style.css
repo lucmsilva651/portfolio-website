@@ -36,9 +36,8 @@ html {
 
 body {
   background: var(--base);
-  width: min(1100px, 87vw);
+  width: min(1180px, 92vw);
   color: var(--text);
-  zoom: 1.12;
   margin: 0 auto;
 }
 
@@ -451,4 +450,12 @@ h1, h2, h3, .wordmark, .section-kicker, .mini-label, .button {
 }
 p, li {
   line-height: 1.7;
+}
+
+/* Redesign polish */
+::selection { background: var(--mauve); color: var(--base); }
+a, button, summary { -webkit-tap-highlight-color: transparent; }
+@media (width<=640px) {
+  html { scroll-padding-top: 132px; }
+  body { width: 100%; }
 }
