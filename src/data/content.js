@@ -16,7 +16,6 @@ export const messages = {
     headline: "Tecnologia feita para ser útil, curiosa e acessível.",
     intro:
       "Sou Lucas Gabriel, estudante de Informática e desenvolvedor por curiosidade. Gosto de criar experiências web e explorar o que existe entre software e hardware.",
-    availability: "Aberto a estágio, jovem aprendiz e projetos em tecnologia",
     projectsLink: "Explorar projetos",
     resumeLink: "Meu LinkedIn",
     aboutLabel: "UM POUCO SOBRE MIM",
@@ -48,7 +47,6 @@ export const messages = {
     projectsLabel: "FEITO COM CURIOSIDADE",
     projectsTitle: "Projetos em destaque",
     projectsSub: "Ideias pessoais e projetos desenvolvidos em colaboração.",
-    projectLinkLabel: "Ver projeto",
     projects: [
       {
         name: "NeoPlayer",
@@ -188,8 +186,6 @@ export const messages = {
       ["2024", "#EstrelaDaProgramação", "Governo do Estado de São Paulo"],
     ],
     allCredentials: "Ver certificações no LinkedIn",
-    moreCredentials: "Ver mais certificados",
-    supportToggle: "Apoiar meu trabalho",
     contactLabel: "VAMOS CONVERSAR?",
     contactTitle: "Vamos conversar?",
     contactText:
@@ -233,7 +229,6 @@ export const messages = {
     headline: "Technology built to be useful, curious, and accessible.",
     intro:
       "I’m Lucas Gabriel, an IT student and developer driven by curiosity. I enjoy creating web experiences and exploring everything between software and hardware.",
-    availability: "Open to internships, apprenticeships, and tech projects",
     projectsLink: "Explore projects",
     resumeLink: "My LinkedIn",
     aboutLabel: "A LITTLE ABOUT ME",
@@ -265,7 +260,6 @@ export const messages = {
     projectsLabel: "BUILT WITH CURIOSITY",
     projectsTitle: "Selected projects",
     projectsSub: "Personal ideas and projects built in collaboration.",
-    projectLinkLabel: "View project",
     projects: [
       {
         name: "NeoPlayer",
@@ -401,8 +395,6 @@ export const messages = {
       ["2024", "#EstrelaDaProgramação", "Government of São Paulo"],
     ],
     allCredentials: "View all credentials on LinkedIn",
-    moreCredentials: "Show more certificates",
-    supportToggle: "Support my work",
     contactLabel: "LET’S TALK",
     contactTitle: "Let’s talk",
     contactText:
