@@ -5,7 +5,7 @@
   --faint: #9a9aa8;
   --accent: #bf5af2;
   --accent-2: #7d7aff;
-  --glass-bg: linear-gradient(150deg, rgba(255,255,255,.16), rgba(255,255,255,.06) 55%, rgba(255,255,255,.10));
+  --glass-bg: linear-gradient(150deg, rgba(52,52,78,.88), rgba(24,24,38,.84) 55%, rgba(38,38,58,.86));
   --glass-border: rgba(255,255,255,.22);
   --glass-shadow: 0 24px 60px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.35), inset 0 -1px 0 rgba(255,255,255,.08);
   --radius: 32px;
@@ -36,8 +36,8 @@ img { display: block; max-width: 100%; }
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
   box-shadow: var(--glass-shadow);
-  backdrop-filter: blur(22px) saturate(180%);
-  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  backdrop-filter: blur(30px) saturate(165%);
+  -webkit-backdrop-filter: blur(30px) saturate(165%);
 }
 .shell { width: min(1180px, 92vw); margin: 0 auto; }
 .skip { position: absolute; left: -9999px; }
@@ -54,7 +54,7 @@ img { display: block; max-width: 100%; }
 .topbar nav { display: flex; gap: 26px; }
 .topbar nav a { color: var(--muted); font-weight: 600; font-size: 15px; transition: color .2s; }
 .topbar nav a:hover { color: #fff; }
-.lang { display: flex; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.10); }
+.lang { display: flex; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.14); }
 .lang button { padding: 6px 14px; border-radius: 999px; color: var(--muted); font-weight: 700; font-size: 13px; transition: all .25s; }
 .lang button.active { background: rgba(255,255,255,.92); color: #14141f; box-shadow: 0 4px 14px rgba(0,0,0,.30); }
 
@@ -121,7 +121,7 @@ img { display: block; max-width: 100%; }
 .project h3 { font-size: 24px; letter-spacing: -0.025em; }
 .project-body > p:not(.project-type):not(.project-meta) { color: var(--muted); line-height: 1.6; flex: 1; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chips li { padding: 6px 13px; border-radius: 999px; background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.14); font-size: 13px; font-weight: 600; }
+.chips li { padding: 6px 13px; border-radius: 999px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.14); font-size: 13px; font-weight: 600; }
 .project-meta { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: #d9a7ff; }
 .project-meta svg { width: 16px; height: 16px; }
 
