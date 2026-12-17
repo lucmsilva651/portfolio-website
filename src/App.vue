@@ -2,7 +2,6 @@
 import { computed, onMounted, ref, watch } from "vue";
 import { useI18n } from "vue-i18n";
 import { Icon } from "@iconify/vue";
-import { LiquidGlass } from "@wxperia/liquid-glass-vue";
 import { donationAddresses } from "./data/content.js";
 
 const { locale, t, tm } = useI18n();
@@ -38,7 +37,21 @@ function updateMetadata() {
     .querySelector('meta[name="description"]')
     ?.setAttribute("content", t("pageDescription"));
 }
-onMounted(updateMetadata);
+const donateLabel = computed(() => (locale.value === "pt" ? "Doar" : "Donate"));
+onMounted(() => {
+  updateMetadata();
+  // URL handler: /doar, /donate, ?doar e #doar abrem direto nas doações
+  const path = window.location.pathname.replace(/\/+$/, "");
+  const params = new URLSearchParams(window.location.search);
+  if (["/doar", "/donate"].includes(path) || params.has("doar") || params.has("donate")) {
+    history.replaceState(null, "", "/#doar");
+  }
+  if (window.location.hash === "#doar") {
+    requestAnimationFrame(() =>
+      document.getElementById("doar")?.scrollIntoView({ behavior: "smooth" }),
+    );
+  }
+});
 watch(locale, updateMetadata);
 
 async function copyAddress(key, value) {
@@ -76,6 +89,7 @@ async function copyAddress(key, value) {
         <a v-for="(item, i) in tm('nav')" :key="item" :href="`#${navIds[i]}`">
           {{ item }}
         </a>
+        <a class="donate-link" href="#doar">{{ donateLabel }}</a>
       </nav>
       <div class="lang" role="group" :aria-label="t('languageSwitch')">
         <button
@@ -117,29 +131,20 @@ async function copyAddress(key, value) {
           </div>
         </div>
 
-        <LiquidGlass
-          class="profile-wrap"
-          :displacement-scale="46"
-          :blur-amount="0.07"
-          :saturation="165"
-          :aberration-intensity="1.5"
-          :elasticity="0.16"
-          :corner-radius="40"
-          padding="0"
-        >
-          <figure class="profile">
+        <figure class="profile">
+          <div class="profile-ring glass">
             <img
               src="https://avatars.githubusercontent.com/u/90426410?v=4&s=640"
               :alt="t('profileImageAlt')"
               width="640"
               height="640"
             />
-            <figcaption>
-              <strong>Lucas Gabriel Machado da Silva</strong>
-              <span>{{ t("buildLine") }}</span>
-            </figcaption>
-          </figure>
-        </LiquidGlass>
+          </div>
+          <figcaption class="glass">
+            <strong>Lucas Gabriel Machado da Silva</strong>
+            <span>{{ t("buildLine") }}</span>
+          </figcaption>
+        </figure>
       </section>
 
       <section id="sobre" class="section">
@@ -278,71 +283,77 @@ async function copyAddress(key, value) {
       </section>
 
       <section id="contato" class="section contact">
-        <p class="kicker">{{ t("contactLabel") }}</p>
-        <h2>{{ t("contactTitle") }}</h2>
-        <p class="section-sub">{{ t("contactText") }}</p>
-        <div class="actions">
-          <a
-            class="btn btn-primary"
-            href="https://t.me/LucasAndroid"
-            target="_blank"
-            rel="noreferrer"
-          >
-            {{ t("telegram") }}
-          </a>
-          <a class="btn glass" href="mailto:lucmsilva651@gmail.com">
-            {{ t("email") }}
-          </a>
-        </div>
-
-        <h3 class="socials-title">{{ t("socialsTitle") }}</h3>
-        <ul class="socials">
-          <li v-for="social in tm('socials')" :key="social[0]">
-            <a
-              class="glass"
-              :href="social[1]"
-              target="_blank"
-              rel="noreferrer"
-              :aria-label="social[0]"
-            >
-              <Icon :icon="social[2]" aria-hidden="true" />
-              <span>{{ social[0] }}</span>
-            </a>
-          </li>
-        </ul>
-
-        <details class="card glass donations">
-          <summary>{{ t("donationsTitle") }}</summary>
-          <p>{{ t("donationsNote") }}</p>
-          <div class="donation-grid">
-            <div class="donation">
-              <span>{{ t("donationPix") }}</span>
-              <code>lucmsilva651@gmail.com</code>
-              <button
-                type="button"
-                class="btn glass btn-small"
-                @click="copyAddress('pix', 'lucmsilva651@gmail.com')"
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <p class="kicker">{{ t("contactLabel") }}</p>
+            <h2>{{ t("contactTitle") }}</h2>
+            <p class="section-sub">{{ t("contactText") }}</p>
+            <div class="actions">
+              <a
+                class="btn btn-primary"
+                href="https://t.me/LucasAndroid"
+                target="_blank"
+                rel="noreferrer"
               >
-                {{ copied === "pix" ? t("copied") : t("copyAddress") }}
-              </button>
-            </div>
-            <div
-              v-for="address in donationAddresses"
-              :key="address[0]"
-              class="donation"
-            >
-              <span>{{ t("donationCrypto") }} · {{ address[0] }}</span>
-              <code>{{ address[1] }}</code>
-              <button
-                type="button"
-                class="btn glass btn-small"
-                @click="copyAddress(address[0], address[1])"
-              >
-                {{ copied === address[0] ? t("copied") : t("copyAddress") }}
-              </button>
+                {{ t("telegram") }}
+              </a>
+              <a class="btn glass" href="mailto:lucmsilva651@gmail.com">
+                {{ t("email") }}
+              </a>
             </div>
           </div>
-        </details>
+          <div class="contact-socials card glass">
+            <h3>{{ t("socialsTitle") }}</h3>
+            <ul class="socials">
+              <li v-for="social in tm('socials')" :key="social[0]">
+                <a
+                  class="glass"
+                  :href="social[1]"
+                  target="_blank"
+                  rel="noreferrer"
+                  :aria-label="social[0]"
+                >
+                  <Icon :icon="social[2]" aria-hidden="true" />
+                  <span>{{ social[0] }}</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="doar" class="section donations-section">
+        <p class="kicker">{{ donateLabel }}</p>
+        <h2>{{ t("donationsTitle") }}</h2>
+        <p class="section-sub">{{ t("donationsNote") }}</p>
+        <div class="donation-grid">
+          <article class="card glass donation featured">
+            <span>{{ t("donationPix") }}</span>
+            <code>lucmsilva651@gmail.com</code>
+            <button
+              type="button"
+              class="btn btn-primary btn-small"
+              @click="copyAddress('pix', 'lucmsilva651@gmail.com')"
+            >
+              {{ copied === "pix" ? t("copied") : t("copyAddress") }}
+            </button>
+          </article>
+          <article
+            v-for="address in donationAddresses"
+            :key="address[0]"
+            class="card glass donation"
+          >
+            <span>{{ t("donationCrypto") }} · {{ address[0] }}</span>
+            <code>{{ address[1] }}</code>
+            <button
+              type="button"
+              class="btn glass btn-small"
+              @click="copyAddress(address[0], address[1])"
+            >
+              {{ copied === address[0] ? t("copied") : t("copyAddress") }}
+            </button>
+          </article>
+        </div>
       </section>
     </main>
 

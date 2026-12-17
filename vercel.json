@@ -1,8 +1,7 @@
 {
-  "rewrites": [
-    {
-      "source": "/:path*",
-      "destination": "/index.html"
-    }
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/doar", "destination": "/#doar", "permanent": false },
+    { "source": "/donate", "destination": "/#doar", "permanent": false }
   ]
 }
