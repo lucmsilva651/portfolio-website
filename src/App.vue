@@ -3,7 +3,6 @@ import { computed, onMounted, ref, watch } from "vue";
 import { useI18n } from "vue-i18n";
 import { Icon } from "@iconify/vue";
 import { donationAddresses } from "./data/content.js";
-import { vLiquidGlass } from "@shulya/liquid-glass/vue";
 
 const { locale, t, tm } = useI18n();
 const copied = ref("");
@@ -78,7 +77,6 @@ async function copyAddress(key, value) {
 
     <header
       class="topbar glass"
-      v-liquid-glass="{ rim: 18, ior: 1.46, height: 20, frosted: 22, fusion: false }"
     >
       <a class="wordmark" href="#inicio" :aria-label="t('homeLink')">
         <img
@@ -138,7 +136,6 @@ async function copyAddress(key, value) {
         <figure class="profile">
           <div
             class="profile-ring glass"
-            v-liquid-glass="{ rim: 22, ior: 1.46, height: 22, frosted: 18, fusion: false }"
           >
             <img
               src="https://avatars.githubusercontent.com/u/90426410?v=4&s=640"
@@ -311,7 +308,6 @@ async function copyAddress(key, value) {
           </div>
           <div
             class="contact-socials card glass"
-            v-liquid-glass="{ rim: 20, ior: 1.46, height: 20, frosted: 24, fusion: false }"
           >
             <h3>{{ t("socialsTitle") }}</h3>
             <ul class="socials">

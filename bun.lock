@@ -6,7 +6,6 @@
       "name": "portfolio-website",
       "dependencies": {
         "@iconify/vue": "^5.0.4",
-        "@shulya/liquid-glass": "^1.1.6",
         "vue": "^3.5.44",
         "vue-i18n": "^11.4.26",
       },
@@ -72,8 +71,6 @@
     "@rolldown/binding-win32-x64-msvc": ["@rolldown/binding-win32-x64-msvc@1.2.15", "", { "os": "win32", "cpu": "x64" }, "sha512-HFZd2QNQYn1JbIi+Hpd7H+r/lkWxcfIu28nirZ6eCn2LafuvmExMlb/P96Sfx5tf7pPArw39IdhmCF8vmV+NhQ=="],
 
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.0.1", "", {}, "sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw=="],
-
-    "@shulya/liquid-glass": ["@shulya/liquid-glass@1.1.6", "", { "peerDependencies": { "@angular/core": ">=14.0.0", "react": ">=17.0.0", "solid-js": ">=1.5.0", "svelte": ">=3.0.0", "vue": ">=3.0.0" }, "optionalPeers": ["@angular/core", "react", "solid-js", "svelte", "vue"] }, "sha512-bVYMd7XLHsFmz/Yn5d2oM7DkuChs9GTwUSzIvZumnm/6d5Gb5dpWaAiKtW6314ouhfj83BrIC7iGKpUY9PP6nw=="],
 
     "@vitejs/plugin-vue": ["@vitejs/plugin-vue@6.0.10", "", { "dependencies": { "@rolldown/pluginutils": "^1.0.1" }, "peerDependencies": { "vite": "^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0", "vue": "^3.2.25 || ^3.6.0-rc.10" } }, "sha512-b80aUQh3n+qEzzZm5oQp3rT2QImeCx58K6eFl/RkJ3d65KW0kTuv5lNsLRVAjbW9YRUpo/wzmvzMgV34bTAItA=="],
 

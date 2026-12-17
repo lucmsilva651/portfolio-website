@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@iconify/vue": "^5.0.4",
-    "@shulya/liquid-glass": "^1.1.6",
     "vue": "^3.5.44",
     "vue-i18n": "^11.4.26"
   },
