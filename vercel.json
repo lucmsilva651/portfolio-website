@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/:path((?!.*\\.).+)",
+      "destination": "/#:path",
+      "permanent": false
+    }
+  ],
   "rewrites": [{ "source": "/:path*", "destination": "/index.html" }],
   "headers": [
     {

@@ -4,3 +4,5 @@
 Agentmap: https://www.lucmsilva.com/.well-known/ard.json
 User-agent: *
 Allow: /
+
+Sitemap: https://www.lucmsilva.com/sitemap.xml
