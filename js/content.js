@@ -180,7 +180,7 @@ export const messages = {
     telegram: "Fale comigo pelo Telegram",
     email: "E-mail: lucmsilva651@gmail.com",
     top: "Voltar ao topo",
-    socialsTitle: "Me encontre nas redes",
+    socialsTitle: "Me encontre nas outras redes",
     donationsTitle: "Apoie meu trabalho",
     donationsNote:
       "Contribua apenas se esse valor não fizer falta. Doações não são reembolsáveis. Para outros meios, fale comigo pelas redes sociais.",
@@ -188,7 +188,6 @@ export const messages = {
     copyAddress: "Copiar",
     copied: "Copiado",
     socials: [
-      ["Telegram", "https://t.me/LucasAndroid", "fa6-brands:telegram"],
       ["GitHub", "https://github.com/lucmsilva651", "fa-brands:github"],
       ["GitLab", "https://gitlab.com/lucmsilva", "fa-brands:gitlab"],
       ["Last.fm", "https://last.fm/user/lucmsilva", "fa6-brands:lastfm-square"],
@@ -379,7 +378,7 @@ export const messages = {
     telegram: "Message me on Telegram",
     email: "E-mail: lucmsilva651@gmail.com",
     top: "Back to top",
-    socialsTitle: "Find me on social media",
+    socialsTitle: "Find me on other social media",
     donationsTitle: "Support my work",
     donationsNote:
       "Only contribute if you can afford it without financial strain. Donations are non-refundable. For other methods, contact me through social media.",
@@ -387,7 +386,6 @@ export const messages = {
     copyAddress: "Copy",
     copied: "Copied",
     socials: [
-      ["Telegram", "https://t.me/LucasAndroid", "fa6-brands:telegram"],
       ["GitHub", "https://github.com/lucmsilva651", "fa-brands:github"],
       ["GitLab", "https://gitlab.com/lucmsilva", "fa-brands:gitlab"],
       ["Last.fm", "https://last.fm/user/lucmsilva", "fa6-brands:lastfm-square"],

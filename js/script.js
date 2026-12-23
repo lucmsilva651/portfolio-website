@@ -53,7 +53,9 @@ function render(languageCode) {
   }
 
   byId("resume-link").href = socialUrl(content, "LinkedIn");
-  byId("telegram-link").href = socialUrl(content, "Telegram");
+  const telegramLink = byId("telegram-link");
+  telegramLink.href = "https://t.me/LucasAndroid";
+  telegramLink.prepend(makeIcon("fa6-brands:telegram", "telegram-icon"));
 
   const sectionTargets = [
     "#home",
