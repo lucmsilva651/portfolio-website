@@ -1,5 +1,6 @@
 # lucmsilva.com
 # All crawlers are welcome. AI agents: see /llms.txt
 
+Agentmap: https://www.lucmsilva.com/.well-known/ard.json
 User-agent: *
 Allow: /
