@@ -92,18 +92,18 @@ export const messages = {
       {
         title: "Desenvolvimento",
         items: [
-          "HTML, CSS, JavaScript",
-          "Vue.js, Nuxt.js",
-          "Node.js, Bun",
-          "Electron, Tauri",
-          "Git, GitHub",
-          "IA, engenharia de prompts",
+          "HTML", "CSS", "JavaScript",
+          "Vue.js", "Nuxt.js",
+          "Node.js", "Bun",
+          "Electron", "Tauri",
+          "Git", "GitHub",
+          "IA", "engenharia de prompts",
         ],
       },
       {
         title: "Sistemas e suporte",
         items: [
-          "Windows, GNU/Linux",
+          "Windows", "GNU/Linux",
           "Instalação em pequena e larga escala",
           "Manutenção e reparos",
           "Recuperação de dados conforme a falha",
@@ -290,18 +290,18 @@ export const messages = {
       {
         title: "Development",
         items: [
-          "HTML, CSS, JavaScript",
-          "Vue.js, Nuxt.js",
-          "Node.js, Bun",
-          "Electron, Tauri",
-          "Git, GitHub",
-          "AI, prompt engineering",
+          "HTML", "CSS", "JavaScript",
+          "Vue.js", "Nuxt.js",
+          "Node.js", "Bun",
+          "Electron", "Tauri",
+          "Git", "GitHub",
+          "AI", "prompt engineering",
         ],
       },
       {
         title: "Systems & support",
         items: [
-          "Windows, GNU/Linux",
+          "Windows", "GNU/Linux",
           "Small- and large-scale installations",
           "Maintenance and repairs",
           "Data recovery depending on the type of failure",
